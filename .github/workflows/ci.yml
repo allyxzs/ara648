@@ -1,0 +1,26 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  testar:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: "1.22"
+      - name: Testes (100% offline)
+        run: |
+          go vet ./...
+          go test ./... -count=1
+      - name: Demo determinística e gráfico byte a byte
+        run: |
+          chmod +x bin/ara648
+          ./bin/ara648 demo
+          ./bin/ara648 espelhar exemplo/trello.json exemplo/todoist.csv exemplo/github.json
+          ./bin/ara648 exportar todoist exemplo/trello.json exemplo/todoist.csv exemplo/github.json
+          ./bin/ara648 grafico /tmp/ara648-grafico-check.svg
+          diff assets/grafico.svg /tmp/ara648-grafico-check.svg
