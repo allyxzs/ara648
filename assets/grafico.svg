@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="400" viewBox="0 0 760 400" font-family="Georgia, serif">
+<rect width="760" height="400" fill="#c89b6a"/>
+<rect x="14" y="14" width="732" height="372" fill="#d9b07c" stroke="#8a5f36" stroke-width="6"/>
+<text x="40" y="52" font-size="24" fill="#3a2a1a">ARA 648 — Sincronizador de Tarefas</text>
+<text x="40" y="80" font-size="15" fill="#6a5136">demo local: 8 entradas de 3 apps · 5 tarefas espelhadas · 15 passos no plano</text>
+<text x="40" y="124" font-size="15" fill="#3a2a1a">a fazer</text><rect x="240" y="108" width="266" height="22" rx="3" fill="#d9a441"/><circle cx="250" cy="119" r="6" fill="#c0392b" stroke="#7b241c" stroke-width="2"/><text x="518" y="124" font-size="15" fill="#3a2a1a">2</text>
+<text x="40" y="162" font-size="15" fill="#3a2a1a">fazendo</text><rect x="240" y="146" width="133" height="22" rx="3" fill="#b5533c"/><circle cx="250" cy="157" r="6" fill="#c0392b" stroke="#7b241c" stroke-width="2"/><text x="385" y="162" font-size="15" fill="#3a2a1a">1</text>
+<text x="40" y="200" font-size="15" fill="#3a2a1a">feito</text><rect x="240" y="184" width="266" height="22" rx="3" fill="#2e7d6b"/><circle cx="250" cy="195" r="6" fill="#c0392b" stroke="#7b241c" stroke-width="2"/><text x="518" y="200" font-size="15" fill="#3a2a1a">2</text>
+<text x="40" y="238" font-size="15" fill="#3a2a1a">duplicadas fundidas</text><rect x="240" y="222" width="400" height="22" rx="3" fill="#7a5a34"/><circle cx="250" cy="233" r="6" fill="#c0392b" stroke="#7b241c" stroke-width="2"/><text x="652" y="238" font-size="15" fill="#3a2a1a">3</text>
+<text x="40" y="276" font-size="15" fill="#3a2a1a">conflitos</text><rect x="240" y="260" width="266" height="22" rx="3" fill="#8f3a26"/><circle cx="250" cy="271" r="6" fill="#c0392b" stroke="#7b241c" stroke-width="2"/><text x="518" y="276" font-size="15" fill="#3a2a1a">2</text>
+</svg>

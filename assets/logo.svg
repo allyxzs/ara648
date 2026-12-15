@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192" font-family="Georgia, serif">
+<rect x="10" y="10" width="172" height="172" rx="10" fill="#cfa873" stroke="#7a5230" stroke-width="12"/>
+<g fill="#b98d58"><circle cx="48" cy="52" r="5"/><circle cx="140" cy="44" r="4"/>
+<circle cx="62" cy="150" r="5"/><circle cx="150" cy="140" r="4"/><circle cx="100" cy="96" r="4"/></g>
+<g transform="rotate(-3 62 78)">
+<rect x="30" y="48" width="64" height="58" rx="3" fill="#fffbe8"/>
+<line x1="40" y1="76" x2="84" y2="76" stroke="#c4ab77" stroke-width="4"/>
+<line x1="40" y1="90" x2="74" y2="90" stroke="#c4ab77" stroke-width="4"/>
+</g>
+<g transform="rotate(2.5 128 118)">
+<rect x="96" y="88" width="64" height="58" rx="3" fill="#fffbe8"/>
+<line x1="106" y1="116" x2="150" y2="116" stroke="#c4ab77" stroke-width="4"/>
+<line x1="106" y1="130" x2="140" y2="130" stroke="#c4ab77" stroke-width="4"/>
+</g>
+<circle cx="62" cy="48" r="10" fill="#c0392b" stroke="#7b241c" stroke-width="3"/>
+<circle cx="58" cy="44" r="3" fill="#ff9d8a"/>
+<circle cx="128" cy="88" r="10" fill="#2e7d6b" stroke="#1d5245" stroke-width="3"/>
+<circle cx="124" cy="84" r="3" fill="#9fd8c9"/>
+<text x="96" y="44" font-size="19" font-weight="bold" fill="#5d4020" text-anchor="middle">648</text>
+</svg>
